@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=D9A441&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+%C2%B7+DAM+%2B+DAW;Java+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+Vue+%C2%B7+React;Construyendo+mundos+en+3D+con+Three.js+y+Blender;Apasionado+de+los+videojuegos" alt="Full Stack Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=D9A441&center=true&vCenter=true&width=640&lines=Full+Stack+Developer;Java+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+Vue+%C2%B7+React;Construyendo+mundos+en+3D+con+Three.js+y+Blender;Apasionado+de+los+videojuegos" alt="Full Stack Developer" />
 </p>
 
 <p align="center">
