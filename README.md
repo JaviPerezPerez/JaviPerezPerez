@@ -9,6 +9,3 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-javierperezperez.pages.dev"><img src="https://img.shields.io/badge/Portfolio_3D-Visitar-D9A441?style=for-the-badge&logo=cloudflarepages&logoColor=white&labelColor=1a0f26" alt="Portfolio" /></a>
-  <a href="mailto:javiperezperez265@gmail.com"><img src="https://img.shields.io/badge/Email-Escríbeme-7FE8FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a0f26" alt="Email" /></a>
-</p>
